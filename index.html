@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ferretería Don Ramón · Demo de SENTRY Ferretería</title>
+<meta name="description" content="Demo de SENTRY Ferretería: ventas en el mesón, pedidos de la página web y WhatsApp, stock con kardex y despachos en el barrio, todo desde el celular. Datos de ejemplo.">
+<meta name="theme-color" content="#0c0f12">
+<meta property="og:title" content="SENTRY Ferretería · demo del sistema de pedidos, stock y despachos">
+<meta property="og:description" content="Pruebe el sistema con la Ferretería Don Ramón, un negocio de ejemplo.">
+<link rel="icon" href="simbolo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="saltar" href="#vista">Ir al contenido</a>
+
+<div class="franja" role="region" aria-label="Aviso de demostración">
+  <p class="franja-txt">Demo de SENTRY Ferretería · datos de ejemplo</p>
+  <div class="franja-acc">
+    <button type="button" class="franja-btn" data-a="reiniciar">Reiniciar demo</button>
+    <a class="franja-cta" href="https://wa.me/56974479565?text=Hola%2C%20vi%20la%20demo%20del%20sistema%20para%20ferreter%C3%ADas" target="_blank" rel="noopener">Quiero este sistema para mi negocio</a>
+  </div>
+</div>
+
+<div class="app">
+  <aside class="lateral">
+    <div class="marca">
+      <img src="simbolo.svg" alt="" width="34" height="34">
+      <div>
+        <strong>Ferretería Don Ramón</strong>
+        <span>SENTRY Ferretería</span>
+      </div>
+    </div>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#/inicio" data-ruta="inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10.5 12 3.5l8.5 7V20a1 1 0 0 1-1 1H15v-6H9v6H4.5a1 1 0 0 1-1-1z"/></svg><span>Inicio</span></a>
+      <a href="#/vender" data-ruta="vender"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h2.6l2.2 11.2a1.5 1.5 0 0 0 1.5 1.2h8.9a1.5 1.5 0 0 0 1.5-1.1l1.8-6.8H6"/></svg><span>Vender</span></a>
+      <a href="#/pedidos" data-ruta="pedidos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 13.5h4.5l1.5 3h5l1.5-3h4.5"/><path d="M6 4.5h12l2.5 9V19a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1v-5.5z"/></svg><span>Pedidos</span><b class="insignia" data-insignia="pedidos" hidden></b></a>
+      <a href="#/stock" data-ruta="stock"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9"/></svg><span>Stock</span></a>
+      <a href="#/despachos" data-ruta="despachos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 5.5h11v10.5h-11zM13.5 9h4l3.5 4v3h-7.5"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></svg><span>Despachos</span></a>
+      <a href="#/reportes" data-ruta="reportes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 20v-6M11.5 20V5M17.5 20v-9M3 20.5h18"/></svg><span>Reportes</span></a>
+    </nav>
+    <p class="lateral-pie">Usuario: Ramón (dueño)</p>
+  </aside>
+
+  <div class="principal">
+    <header class="cab-movil">
+      <img src="simbolo.svg" alt="" width="30" height="30">
+      <strong>Ferretería Don Ramón</strong>
+    </header>
+    <main id="vista" class="vista" tabindex="-1">
+      <noscript><p class="vacio">Esta demo necesita JavaScript activado para funcionar.</p></noscript>
+    </main>
+  </div>
+</div>
+
+<div id="hoja" class="hoja-fondo" hidden>
+  <div class="hoja" role="dialog" aria-modal="true" aria-labelledby="hoja-tit">
+    <div class="hoja-cab">
+      <h2 id="hoja-tit" class="hoja-tit"></h2>
+      <button type="button" class="hoja-cerrar" data-a="cerrarHoja" aria-label="Cerrar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="hoja-cuerpo"></div>
+  </div>
+</div>
+
+<div id="aviso" class="aviso" role="status" aria-live="polite"></div>
+
+<script src="datos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
